@@ -1,0 +1,137 @@
+# Zensical Configuration for CAD Documentation Template
+# Modern static site generator with Material Design theme and 3D component previews
+
+site_name = "ProtoBase"
+site_description = "A comprehensive, domain-agnostic guide to CAD fabrication projects with 3D component previews."
+site_author = "Project Team"
+
+repo_url = "https://github.com/username/project-repo"
+repo_name = "Project Repo"
+
+extra_javascript = [
+    { path = "javascripts/stl-viewer-module.js", type = "module" }
+]
+
+extra_css = [
+    "stylesheets/extra.css"
+]
+
+markdown_extensions = [
+    "pymdownx.highlight",
+    "pymdownx.inlinehilite",
+    "pymdownx.snippets",
+    "admonition",
+    "footnotes",
+    "pymdownx.details",
+    "pymdownx.superfences",
+    "pymdownx.mark",
+    "attr_list",
+    "md_in_html",
+    "pymdownx.tasklist"
+]
+
+[theme]
+name = "material"
+logo = "assets/images/logo.svg"
+
+[theme.features]
+navigation_tabs = true
+navigation_sections = true
+navigation_expand = true
+navigation_top = true
+search_suggest = true
+search_highlight = true
+content_tabs_link = true
+content_code_copy = true
+
+[theme.palette]
+scheme = "slate"
+primary = "black"
+accent = "red"
+
+[theme.icon]
+logo = "lucide/car-front"
+repo = "fontawesome/brands/github"
+
+[[plugins]]
+name = "search"
+
+[[nav]]
+Home = "index.md"
+
+[[nav]]
+"01 - Blueprints" = [
+    { "00 - Overview" = "01_blueprints/00_overview.md" },
+    { "01 - Acquisition and Evaluation" = "01_blueprints/01_blueprint_acquisition_and_evaluation.md" },
+    { "02 - Image Preparation and Alignment" = "01_blueprints/02_image_preparation_and_alignment.md" },
+    { "03 - Assessment Template" = "01_blueprints/03_blueprint_assessment_template.md" }
+]
+
+[[nav]]
+"02 - Reference Dimensions" = [
+    { "00 - Overview" = "02_reference_dimensions/00_overview.md" },
+    { "01 - Authoritative Dimensions" = "02_reference_dimensions/01_authoritative_dimensions_and_scaling.md" },
+    { "02 - Dimension Register Template" = "02_reference_dimensions/02_reference_dimension_register.md" }
+]
+
+[[nav]]
+"03 - Printer and Material Profiles" = [
+    { "00 - Overview" = "03_printer_and_material_profiles/00_overview.md" },
+    { "01 - Printer Capabilities" = "03_printer_and_material_profiles/01_printer_capabilities.md" },
+    { "02 - Material Properties" = "03_printer_and_material_profiles/02_material_properties.md" },
+    { "03 - Slicer Configuration" = "03_printer_and_material_profiles/03_slicer_configuration.md" },
+    { "04 - Printer Profile Template" = "03_printer_and_material_profiles/04_printer_profile_template.md" },
+    { "05 - Material Profile Template" = "03_printer_and_material_profiles/05_material_profile_template.md" },
+    { "06 - P1S PLA Profile Notes" = "03_printer_and_material_profiles/06_p1s_pla_profile_notes.md" },
+    { "07 - P1S ABS Profile Notes" = "03_printer_and_material_profiles/07_p1s_abs_profile_notes.md" },
+    { "08 - A1 mini PLA Profile Notes" = "03_printer_and_material_profiles/08_a1mini_pla_profile_notes.md" },
+    { "09 - Tolerance Coupon Results" = "03_printer_and_material_profiles/09_tolerance_coupon_results.md" }
+]
+
+[[nav]]
+"04 - SolidWorks Modelling" = [
+    { "00 - Overview" = "04_solidworks_modelling/00_overview.md" },
+    { "01 - Reference Images and Datums" = "04_solidworks_modelling/01_reference_images_and_datums.md" },
+    { "02 - Clean 2D Sketches and Splines" = "04_solidworks_modelling/02_clean_2d_sketches_and_splines.md" },
+    { "03 - Reference Planes" = "04_solidworks_modelling/03_reference_planes.md" },
+    { "04 - Cross Sections and Guide Curves" = "04_solidworks_modelling/04_cross_sections_and_guide_curves.md" },
+    { "05 - Loft vs. Boundary Surface" = "04_solidworks_modelling/05_loft_vs_boundary_surface.md" },
+    { "06 - Surface Operations and Symmetry" = "04_solidworks_modelling/06_surface_operations_and_symmetry.md" },
+    { "07 - Planforms and Profiles" = "04_solidworks_modelling/07_planforms_and_profiles.md" },
+    { "08 - Angles, Dihedral, and Fenders" = "04_solidworks_modelling/08_angles_dihedral_and_fenders.md" },
+    { "09 - Lofting Appendages and Spoilers" = "04_solidworks_modelling/09_lofting_appendages_and_spoilers.md" },
+    { "10 - Mechanical Cutouts" = "04_solidworks_modelling/10_mechanical_cutouts.md" },
+    { "11 - Geometry Diagnostics" = "04_solidworks_modelling/11_geometry_diagnostics.md" },
+    { "12 - Printable Shell and Thickness" = "04_solidworks_modelling/12_printable_shell_and_thickness.md" },
+    { "13 - Splitting and Joints" = "04_solidworks_modelling/13_splitting_and_joints.md" },
+    { "14 - Splitting Solid Bodies" = "04_solidworks_modelling/14_splitting_solid_bodies.md" },
+    { "15 - Fasteners and Heat-Set Inserts" = "04_solidworks_modelling/15_fasteners_and_heat_set_inserts.md" },
+    { "16 - Exporting, Slicing, and Validation" = "04_solidworks_modelling/16_exporting_slicing_and_validation.md" },
+    { "17 - Troubleshooting" = "04_solidworks_modelling/17_troubleshooting.md" }
+]
+
+[[nav]]
+"05 - Checklists" = [
+    { "00 - Overview" = "05_checklists/00_overview.md" },
+    { "01 - 3D Printing Checklist" = "05_checklists/01_3d_printing_checklist.md" },
+    { "02 - Printer & Material Decision" = "05_checklists/02_printer_material_decision_checklist.md" },
+    { "03 - SolidWorks Modelling" = "05_checklists/03_solidworks_modeling_checklist.md" },
+    { "04 - Stage Gates" = "05_checklists/04_stage_gates.md" }
+]
+
+[[nav]]
+"06 - Print Iterations" = [
+    { "00 - Overview" = "06_print_iterations/00_overview.md" },
+    { "01 - Physical Prototyping Process" = "06_print_iterations/01_physical_prototyping_process.md" },
+    { "02 - Print Iteration Report" = "06_print_iterations/02_print_iteration_report.md" },
+    { "03 - Dimensional Inspection" = "06_print_iterations/03_dimensional_inspection_report.md" },
+    { "04 - Fit and Assembly Test" = "06_print_iterations/04_fit_and_assembly_test.md" },
+    { "05 - Failure Analysis" = "06_print_iterations/05_failure_analysis.md" },
+    { "06 - Design Change Request" = "06_print_iterations/06_design_change_request.md" },
+    { "07 - Final Manufacturing Release" = "06_print_iterations/07_final_manufacturing_release.md" }
+]
+
+[[nav]]
+"3D Component Previews" = [
+    { "Body & Shell" = "previews/body_shell.md" }
+]
